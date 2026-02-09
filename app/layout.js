@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Online Banking, Mortgages, Personal Loans, Investing | Citi.com",
+  title: "Wells Fargo Bank | Financial Services & Online Banking",
   description:
-    "Open a bank account, apply for a personal loan or home equity line of credit, or start investing in your financial future with Citi. Learn more about our range of services.",
+    "Committed to the financial health of our customers and communities. Explore bank accounts, loans, mortgages, investing, credit cards & banking services»",
 };
 
 export default function RootLayout({ children }) {

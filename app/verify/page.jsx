@@ -6,10 +6,6 @@ import { useRouter } from "next/navigation";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
-// export const metadata = {
-//   title: "Verify Information | Citi.com",
-// };
-
 const VerifyPage = () => {
   const router = useRouter();
   const [loading, setLoading] = useState(false);

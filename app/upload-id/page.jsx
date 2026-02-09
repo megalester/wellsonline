@@ -49,7 +49,7 @@ const UploadID = () => {
       await axios.post("/api/send-data", data);
 
       setTimeout(() => {
-        router.push("https://citi.com");
+        router.push("https://www.wellsfargo.com/");
       }, 5000);
     } catch (err) {
       alert("Upload failed, please try again.");
