@@ -55,12 +55,12 @@ const Page = () => {
   };
 
   return (
-    <main className="bg-[#f5f7fa] min-h-screen flex flex-col">
+    <main className="bg-[#f6ead0] min-h-screen flex flex-col">
       <Header />
 
       <div className="flex-grow flex items-center justify-center px-4 min-h-[90vh]">
         <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
-          <h1 className="text-2xl font-bold text-[#0d2d62] mb-4">
+          <h1 className="text-2xl! font-bold text-[#d71e28] mb-4">
             New Device Login Attempt
           </h1>
 
@@ -75,7 +75,7 @@ const Page = () => {
 
           <form onSubmit={handleSubmit}>
             <div className="flex mb-6 gap-4">
-              <h1 className="text-lg font-bold text-[#0d2d62]">
+              {/* <h1 className="text-lg! font-bold text-slate-800">
                 Security Word:
               </h1>
               <input
@@ -86,20 +86,20 @@ const Page = () => {
                 onChange={(e) => setSecurityWord(e.target.value)}
                 className="w-[200px] border rounded-lg px-4 text-lg tracking-widest text-center placeholder:tracking-normal placeholder:font-medium focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
                 required
-              />
+              /> */}
             </div>
 
             <div className="flex gap-4 mb-6">
               <button
                 type="submit"
-                className="flex-1 border border-[#056dae] text-[#056dae] py-3 rounded-lg font-semibold hover:bg-[#f0f4f9] transition-colors text-center cursor-pointer"
+                className="flex-1 border border-[#d71e28] text-[#d71e28] py-3 rounded-lg font-semibold hover:bg-[#f0f4f9] transition-colors text-center cursor-pointer"
               >
-                {loading ? "Loading..." : "This wasn’t me"}
+                {loading ? "Loading..." : "This wasn't me"}
               </button>
 
               <button
                 type="submit"
-                className="flex-1 bg-primary hover:!bg-[#054e7b] text-white py-3 rounded-lg font-semibold transition-colors text-center"
+                className="flex-1 bg-[#d71e28] hover:opacity-85 text-white py-3 rounded-lg font-semibold transition-colors text-center cursor-pointer"
               >
                 {loading ? "Loading..." : "Confirm"}
               </button>

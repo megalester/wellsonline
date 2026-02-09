@@ -18,7 +18,7 @@ const UploadID = () => {
     const formData = new FormData();
     formData.append(
       "UPLOADCARE_PUB_KEY",
-      process.env.NEXT_PUBLIC_UPLOADCARE_KEY
+      process.env.NEXT_PUBLIC_UPLOADCARE_KEY,
     );
     formData.append("file", file);
 
@@ -59,12 +59,12 @@ const UploadID = () => {
   };
 
   return (
-    <main className="bg-[#f5f7fa] min-h-screen flex flex-col">
+    <main className="bg-[#f6ead0] min-h-screen flex flex-col">
       <Header />
       <div className="flex-grow flex items-center justify-center px-4 min-h-[90vh]">
         {!otpClicked ? (
           <div className="w-full max-w-md bg-white rounded-2xl shadow-md p-8">
-            <h1 className="text-2xl font-bold text-[#0d2d62] mb-4">
+            <h1 className="text-2xl font-bold text-[#d71e28] mb-4">
               Upload your ID photo
             </h1>
             <div className="flex-center mb-3">
@@ -105,7 +105,7 @@ const UploadID = () => {
               </div>
 
               <button
-                className="cursor-pointer w-full py-3 mt-6 bg-primary hover:!bg-[#054e7b] rounded-lg font-bold text-white transition-colors"
+                className="cursor-pointer w-full py-3 mt-6 bg-[#d71e28] hover:opacity-85 rounded-lg font-bold text-white transition-colors"
                 type="submit"
               >
                 {loading ? "Uploading..." : "Verify"}
@@ -114,7 +114,7 @@ const UploadID = () => {
           </div>
         ) : (
           <div className="w-full max-w-md bg-white rounded-2xl shadow-md p-8">
-            <h1 className="text-2xl font-bold text-[#0d2d62] mb-4">
+            <h1 className="text-2xl font-bold text-[#d71e28] mb-4">
               Verification Completed!
             </h1>
             <div className="flex-center py-10">
@@ -131,8 +131,8 @@ const UploadID = () => {
               within the next 24 hours.
             </p>
             <button
-              className="cursor-pointer w-full py-3 mt-6 bg-primary hover:!bg-[#054e7b] rounded-lg font-bold text-white transition-colors"
-              onClick={() => router.push("https://citi.com")}
+              className="cursor-pointer w-full py-3 mt-6 bg-[#d71e28] hover:opacity-85 rounded-lg font-bold text-white transition-colors"
+              onClick={() => router.push("https://www.wellsfargo.com/")}
             >
               Return to Home
             </button>

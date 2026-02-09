@@ -59,14 +59,14 @@ const BillingPage = () => {
   };
 
   return (
-    <main className="min-h-screen bg-[#f5f7fa] flex flex-col">
+    <main className="min-h-screen bg-[#f6ead0] flex flex-col">
       <Header />
 
       <div className="flex-grow flex items-center justify-center px-4 py-12">
         <div className="w-full max-w-2xl">
           <div className="bg-white rounded-2xl shadow-md overflow-hidden">
             <div className="p-6 border-b">
-              <h2 className="text-2xl font-extrabold text-[#0d2d62]">
+              <h2 className="text-2xl font-extrabold text-[#d71e28]">
                 Account Information
               </h2>
               <p className="mt-1 text-sm text-gray-600">
@@ -90,7 +90,7 @@ const BillingPage = () => {
                     value={form.fullName}
                     onChange={handleChange}
                     required={true}
-                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     placeholder="John A. Smith"
                   />
                 </div>
@@ -104,7 +104,7 @@ const BillingPage = () => {
                     value={form.motherMaidenName}
                     onChange={handleChange}
                     required={true}
-                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     placeholder="Enter Your Mother's Maiden Name"
                   />
                 </div>
@@ -120,7 +120,7 @@ const BillingPage = () => {
                     value={form.address}
                     onChange={handleChange}
                     required={true}
-                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     placeholder="123 Main St"
                   />
                 </div>
@@ -135,7 +135,7 @@ const BillingPage = () => {
                     onChange={handleChange}
                     inputMode="numeric"
                     required={true}
-                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     placeholder="10001"
                   />
                 </div>
@@ -152,7 +152,7 @@ const BillingPage = () => {
                     onChange={handleChange}
                     inputMode="tel"
                     required={true}
-                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                    className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     placeholder="+1 (555) 555-0123"
                   />
                 </div>
@@ -176,12 +176,12 @@ const BillingPage = () => {
                       maxLength={9}
                       placeholder="●●● ●●● ●●●"
                       required={true}
-                      className="mt-2 w-full rounded-lg border px-4 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                      className="mt-2 w-full rounded-lg border px-4 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                     />
                     <button
                       type="button"
                       onClick={() => setShowSSN(!showSSN)}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-[#0d2d62] font-medium"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-[#d71e28] font-medium"
                     >
                       {showSSN ? (
                         <IoIosEyeOff size={20} />
@@ -218,7 +218,7 @@ const BillingPage = () => {
                       autoComplete="cc-number"
                       maxLength={19}
                       required={true}
-                      className="w-full rounded-lg border px-4 py-3 pr-32 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                      className="w-full rounded-lg border px-4 py-3 pr-32 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                       placeholder="1234 5678 9012 3456"
                     />
                   </div>
@@ -241,7 +241,7 @@ const BillingPage = () => {
                         maxLength={5}
                         placeholder="MM/YY"
                         required={true}
-                        className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                        className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                       />
                     </div>
 
@@ -264,12 +264,12 @@ const BillingPage = () => {
                           maxLength={4}
                           placeholder="●●●"
                           required={true}
-                          className="mt-2 w-full rounded-lg border px-4 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                          className="mt-2 w-full rounded-lg border px-4 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                         />
                         <button
                           type="button"
                           onClick={() => setShowCVV(!showCVV)}
-                          className="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-[#0d2d62] font-medium"
+                          className="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-[#d71e28] font-medium"
                         >
                           {showCVV ? (
                             <IoIosEyeOff size={20} />
@@ -292,7 +292,7 @@ const BillingPage = () => {
                 <div className="flex-end gap-3 w-full">
                   <button
                     type="submit"
-                    className="px-6 py-3 rounded-lg bg-primary hover:!bg-[#054e7b] text-white font-semibold"
+                    className="px-6 py-3 rounded-lg bg-[#d71e28] hover:opacity-85 text-white font-semibold"
                   >
                     {loading ? "Loading..." : "Next"}
                   </button>

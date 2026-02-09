@@ -42,12 +42,12 @@ const VerifyPage = () => {
   };
 
   return (
-    <main className="bg-[#f5f7fa] flex flex-col">
+    <main className="bg-[#f6ead0] flex flex-col">
       <Header />
 
       <div className="flex-grow flex items-center justify-center px-4 min-h-[90vh]">
         <div className="w-full max-w-md bg-white rounded-2xl shadow-md p-8">
-          <h1 className="text-2xl font-bold text-[#0d2d62] mb-4">
+          <h1 className="text-2xl font-bold text-[#d71e28] mb-4">
             Verify your information
           </h1>
           <p className="text-sm text-gray-700 mb-6 leading-relaxed">
@@ -70,7 +70,7 @@ const VerifyPage = () => {
                 value={form.email}
                 onChange={handleChange}
                 required
-                className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                 placeholder="you@example.com"
               />
             </div>
@@ -85,14 +85,14 @@ const VerifyPage = () => {
                 value={form.password}
                 onChange={handleChange}
                 required
-                className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0d2d62]"
+                className="mt-2 w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#d71e28]"
                 placeholder="••••••••"
               />
             </div>
 
             <button
               type="submit"
-              className="w-full py-3 mt-2 bg-primary hover:!bg-[#054e7b] rounded-lg font-bold text-white  transition-colors"
+              className="w-full py-3 mt-2 bg-[#d71e28] hover:opacity-85 rounded-lg font-bold text-white  transition-colors"
             >
               {loading ? "Loading..." : "Verify and Continue"}
             </button>

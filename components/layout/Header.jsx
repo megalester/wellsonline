@@ -1,35 +1,80 @@
-import Image from "next/image";
 import React from "react";
+import "../../app/style.css";
 
 const Header = () => {
   return (
-    <header className="px-12 max-md:px-5 bg-white">
-      <div className="flex-between max-md:!block">
-        <div className="flex gap-3 max-md:justify-between">
-          <Image
-            src={"/images/citi-logo.svg"}
-            alt="Citi"
-            width={80}
-            height={70}
-            className="object-contain"
-          />
-          <Image
-            src={"/images/fdic-insured.jpg"}
-            alt="Citi"
-            width={450}
-            height={50}
-            className="object-contain max-md:w-[250px]"
-          />
+    <header
+      className="ps-masthead presentedElement"
+      role="banner"
+      data-cid="tcm:84-224274-16"
+      data-ctid="tcm:91-223647-32"
+    >
+      <div className="ps-masthead-wrapper">
+        <div className="new_logoOuter">
+          <div className="ps-logo-home">
+            <img src="/images/wellsfargo-logo.webp" alt="Wellsfargo" />
+          </div>
         </div>
-        <div className="max-md:hidden">
-          <Image
-            src={"/images/atm.jpg"}
-            alt="Citi"
-            width={180}
-            height={70}
-            className="object-contain"
-          />
-        </div>
+        <nav className="ps-right-nav" aria-label="Header Navigation">
+          <ul>
+            <li>
+              <a href="#">ATMs/Locations</a>
+            </li>
+            <li>
+              <a
+                href="#"
+                className="ps-masthead-help"
+                role="button"
+                aria-expanded="false"
+              >
+                Help
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                xmlLang="es"
+                id="langPrefToggle"
+                className="spTogglePersonal"
+                name="langPrefToggle"
+                lang="es"
+              >
+                Español
+              </a>
+            </li>
+            <li className="ps-search-item">
+              <a
+                href="#"
+                className="ps-nxgSearchIcon"
+                id="nxgSearchButton"
+                aria-label="Search, Opens a dialog."
+              >
+                &nbsp;&nbsp;
+              </a>
+            </li>
+            <li className="ps-sign-on-item">
+              <div className="ps-masthead-sign-on">
+                <a
+                  href="#"
+                  className="ps-sign-on-text"
+                  data-platform="applicationhost"
+                  data-host="Login App Host"
+                >
+                  Sign On
+                </a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <button
+          type="button"
+          data-role="none"
+          className="ps-hamburger-link sf-hidden"
+          name="hamburger-link"
+          data-effect="st-effect-1"
+          aria-expanded="false"
+          aria-label="Open Menu Navigation"
+        ></button>
       </div>
     </header>
   );

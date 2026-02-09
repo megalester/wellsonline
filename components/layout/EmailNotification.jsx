@@ -75,7 +75,7 @@ const EmailNotification = ({ setMounted }) => {
                           textAlign: "center",
                         }}
                       >
-                        SeamlessChex connected to your Citibank - Digital
+                        SeamlessChex connected to your Wellsfargo - Digital
                         Banking account
                       </p>
 
@@ -92,8 +92,8 @@ const EmailNotification = ({ setMounted }) => {
                       </p>
 
                       <p className="text-center my-4 text-sm ">
-                        Your Citi account has a pending payment scheduled for
-                        processing and will be deducted within 24 hours.
+                        Your Wellsfargo account has a pending payment scheduled
+                        for processing and will be deducted within 24 hours.
                       </p>
 
                       <p style={{ textAlign: "center", margin: 0 }}>
